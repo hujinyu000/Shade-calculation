@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as follows."
+title: "Urban Shade"
+type: software
+authors:
+  - family-names: "Hu"
+    given-names: "Jinyu"
+    affiliation: "Department of Environmental Science and Engineering, Fudan University"
+    email: "hujy24@m.fudan.edu.cn"
+license: "MIT"
+abstract: "Urban Shade is an open-source pipeline for city-scale shadow analysis that builds digital surface models, computes horizon-angle lookup tables, and produces time-resolved shade datasets."
+keywords:
+  - urban shade
+  - digital surface model
+  - ray tracing
+  - solar geometry
+  - urban climate
